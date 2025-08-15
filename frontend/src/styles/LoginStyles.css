@@ -1,0 +1,27 @@
+.login-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  background-color: var(--card-background);
+  padding: 2.5rem;
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 20px var(--shadow-color);
+  max-width: 450px;
+  width: 100%;
+  text-align: center;
+}
+
+.login-title {
+  color: var(--secondary-color);
+  margin-bottom: 2rem;
+  font-size: 1.75rem;
+}
+
+.login-link-text {
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+}
