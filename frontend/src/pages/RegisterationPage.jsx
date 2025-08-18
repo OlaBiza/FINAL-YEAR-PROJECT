@@ -24,7 +24,7 @@ const RegistrationPage = () => {
     console.log("Attempting to register with data:", registrationData);
     alert("Voice and user data captured! Now, send this to the backend for registration.");
     // Example fetch call:
-    // fetch('http://127.0.0.1:8000/api/register/', {
+    // fetch('https://voice-fingerprint-system.onrender.com/api/register/', {
     //   method: 'POST',
     //   headers: {
     //     'Content-Type': 'application/json',
