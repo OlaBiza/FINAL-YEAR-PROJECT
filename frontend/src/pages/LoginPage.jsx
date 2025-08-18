@@ -14,7 +14,7 @@ const LoginPage = () => {
     console.log("Attempting to log in with voice data:", voiceData);
     alert("Voice data captured! Now, send this to the backend for authentication.");
     // Example fetch call:
-    // fetch('http://127.0.0.1:8000/api/login/', {
+    // fetch('https://voice-fingerprint-system.onrender.com/api/login/', {
     //   method: 'POST',
     //   headers: {
     //     'Content-Type': 'application/json',
